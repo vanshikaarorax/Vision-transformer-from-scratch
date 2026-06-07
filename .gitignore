@@ -49,9 +49,7 @@ runs/
 # Weights & Biases
 wandb/
 
-# Datasets
-data/
-datasets/
+
 
 # Large Numpy Files
 *.npy
