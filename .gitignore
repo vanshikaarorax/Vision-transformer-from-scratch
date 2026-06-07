@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# Python Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model Checkpoints
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+
+# TensorBoard
+runs/
+
+# Weights & Biases
+wandb/
+
+# Datasets
+data/
+datasets/
+
+# Large Numpy Files
+*.npy
+*.npz
+
+# Images Generated During Experiments
+outputs/
+results/
+figures/
+
+# Temporary Files
+tmp/
+temp/
+
+# Jupyter Runtime
+*.json
+
+# Cache
+.cache/
+
+# Torch Compile Cache
+torch_compile_debug/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+coverage.xml
+
+# Misc
+*.bak
+*.swp
